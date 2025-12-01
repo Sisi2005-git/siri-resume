@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Siri A R — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --olive:#9aa196;
+      --light:#f6f6f2;
+      --sand:#e9e6e0;
+      --text:#444;
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Open Sans',system-ui,Arial; margin:0; background:var(--light); color:var(--text);}
+    .resume{max-width:1000px;margin:28px auto;border-radius:6px;overflow:hidden;box-shadow:0 6px 30px rgba(0,0,0,0.08);display:grid;grid-template-columns:360px 1fr;background:white}
+
+    /* Left column */
+    .left{background:var(--olive);color:#fff;padding:32px 28px 24px;display:flex;flex-direction:column;gap:20px}
+    .photo{width:100%;height:260px;background:#ddd url('/mnt/data/WhatsApp Image 2025-12-01 at 2.03.56 PM.jpeg') center/cover no-repeat;border-radius:4px}
+    .section-title{letter-spacing:2px;font-weight:700;color:rgba(255,255,255,0.95);margin-top:6px}
+    .profile{font-size:14px;line-height:1.5;opacity:0.95}
+
+    .skills-list, .awards-list{list-style:none;padding:0;margin:0;font-size:14px}
+    .skills-list li, .awards-list li{margin:8px 0;padding-left:8px;position:relative}
+    .skills-list li:before{content:"•";position:absolute;left:0;top:0;color:rgba(255,255,255,0.9)}
+
+    .contact{display:flex;gap:14px;align-items:center;font-size:14px;margin-top:auto}
+    .contact .icon{width:18px;height:18px;opacity:0.95}
+    .contact a{color:rgba(255,255,255,0.95);text-decoration:none}
+
+    /* Right column */
+    .right{padding:34px 44px}
+    .name{font-family:'Montserrat',sans-serif;color:#666;font-size:48px;letter-spacing:4px;margin:0 0 6px}
+    .role{color:#9aa196;letter-spacing:2px;margin:0 0 18px;font-weight:600}
+
+    .work, .education{border-top:1px solid var(--sand);padding-top:22px;margin-top:6px}
+    h3.section{font-size:20px;letter-spacing:2px;margin:0 0 12px;color:#555}
+
+    .job{margin-bottom:14px}
+    .job h4{margin:0;font-weight:700}
+    .job .meta{font-style:italic;color:#777;margin-bottom:8px;font-size:14px}
+    .job ul{margin:6px 0 0 18px}
+    .job ul li{margin:6px 0}
+
+    .edu{margin-top:14px}
+    .edu h4{margin:0;font-weight:700}
+    .edu .meta{font-style:italic;color:#777;margin-bottom:8px;font-size:14px}
+    .edu ul{margin:6px 0 0 18px}
+
+    /* responsive */
+    @media (max-width:820px){
+      .resume{grid-template-columns:1fr;max-width:720px}
+      .left{order:2}
+      .right{order:1;padding:22px}
+      .photo{height:220px}
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <aside class="left">
+      <img class="photo" src=" WhatsApp Image 2025-12-01 at 2.03.55 PM.jpeg" alt="Profile Photo" />
+
+      <div>
+        <div class="section-title">PROFILE</div>
+        <p class="profile">Aspiring full stack developer with a strong foundation in JavaScript, Python, and modern web development practices. I focus on building clean, scalable applications and enjoy working across both frontend and backend.</p>
+      </div>
+
+      <div>
+        <div class="section-title">SKILLS</div>
+        <ul class="skills-list">
+          <li>Project Management</li>
+          <li>Software Development</li>
+          <li>React , Tailwind , Mongodb</li>
+          <li>Strapi, Sql.</li>
+          <li>Staff and User Training</li>
+          <li>Process Improvement</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="section-title">AWARDS</div>
+        <ul class="awards-list">
+          <li>Social impact award for the Project (Nasa space apps)</li>
+          <li>Best Mobile App Design, HGFZ Graduate Center</li>
+        </ul>
+      </div>
+
+      <div class="contact">
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <div>📞 8073094411</div>
+          <div>✉️ siriar2408@gmail.com</div>
+          <div>✉️ busisiri@gmail.com</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="right">
+      <header>
+        <h1 class="name">Siri A R</h1>
+        <div class="role">FULL STACK DEVELOPER</div>
+      </header>
+
+      <section class="work">
+        <h3 class="section">WORK EXPERIENCE</h3>
+
+        <div class="job">
+          <h4>Full stack intern</h4>
+          <div class="meta">Westheon FGW | Oct 2017 - present</div>
+          <ul>
+            <li>Experience with real world problems.</li>
+            <li>Gained experience in starpi , tailwind, React, Node.js etc</li>
+            <li>Learnt python and project management.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h4>Hackathons and Ideathons</h4>
+          <div class="meta">Pixelpoint Hive | Jan 2014 - Sept 2017</div>
+          <ul>
+            <li>Managed complex projects from start to finish</li>
+            <li>Collaborated with other coders.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="education">
+        <h3 class="section">EDUCATIONAL HISTORY</h3>
+
+        <div class="edu">
+          <h4>Dayananda Sagar University</h4>
+          <div class="meta">Masters in Project Management | Jan 2013 - Dec 2014</div>
+          <ul>
+            <li>Studied Computer science engineering with 8.5 CGPA</li>
+            <li>Took electives like Power BI, Java, IOT.</li>
+            <li>Was part of clubs like International affairs which thought me leadership, project management and gave exposure to international opportunities.</li>
+            <li>A proud classical dance with 10 years experience.</li>
+          </ul>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
